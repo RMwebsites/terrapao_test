@@ -67,8 +67,8 @@
 }
 </script>
 <!-- /SEO -->
-<meta name="theme-color" content="#B8431A">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23B8431A'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='30' font-weight='700' text-anchor='middle' fill='%23fff'%3ETP%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#B3261E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23B3261E'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='30' font-weight='700' text-anchor='middle' fill='%23fff'%3ETP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;500;700;800&display=swap" rel="stylesheet">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches||/[?&]motion\b/.test(location.search)){document.documentElement.classList.add('m');setTimeout(()=>document.documentElement.classList.remove('m'),3000)}</script>
@@ -104,15 +104,16 @@ footer{padding:28px 0 36px;font-size:14px}footer .wrap{display:flex;justify-cont
 @media (prefers-reduced-motion:reduce){html:not(.force-motion) *{animation:none!important;transition:none!important}}
 
 
-:root{--orange:#B8431A;--orange-hi:#D05020;--green:#1E4D3A;--yellow:#F4C430;--bg:#FFFFFF;--ink:#1B1B18;--body:#3A3A33;--muted:#5D5D52;--rule:#E4E2DA;--primary:#B8431A;--today:#B8431A;
+:root{--orange:#B3261E;--orange-hi:#B3261E;--green:#1E5B4A;--board:#1F2A26;--chalk:#F4EFE6;--yellow:#9FD3C7;--bg:#FFFFFF;--ink:#1B1B18;--body:#3A3A33;--muted:#5D5D52;--rule:#E4E2DA;--primary:#B3261E;--today:#B3261E;
 --slab:"Alfa Slab One",Georgia,serif;--sans:"Karla",system-ui,sans-serif;--callbar:#1E4D3A;--map-bg:#1E4D3A;--radius-btn:10px}
-.awning{height:46px;background:repeating-linear-gradient(90deg,var(--orange) 0 46px,#fff 46px 92px);position:relative}
-.awning::after{content:"";position:absolute;left:0;right:0;bottom:-14px;height:14px;background:radial-gradient(circle at 23px 0,var(--orange) 22px,transparent 23px) 0 0/92px 14px repeat-x,radial-gradient(circle at 69px 0,#fff 22px,transparent 23px) 0 0/92px 14px repeat-x}
+.awning{height:14px;background:var(--orange);position:relative}
+.awning::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12px;background:radial-gradient(circle at 12px 0,var(--orange) 11px,transparent 12px) 0 0/24px 12px repeat-x;z-index:1}
+.calcada{height:28px;background-color:#fff;background-image:radial-gradient(circle,#1F2A26 2px,transparent 2.5px),radial-gradient(circle,#c9c4ba 2px,transparent 2.5px);background-size:14px 14px,14px 14px;background-position:0 0,7px 7px;opacity:.55}
 .nav{background:#fff}.nav.scrolled{border-bottom-color:var(--rule)}
 .brand{font:400 26px/1 var(--slab);color:var(--orange)}
 .menu,.status{color:var(--body)}
-.btn-o{background:var(--orange);color:#fff}.btn-o:hover{background:#953614}
-.btn-g{background:var(--green);color:#fff}.btn-g:hover{background:#143628}
+.btn-o{background:var(--orange);color:#fff}.btn-o:hover{background:#8C1D17}
+.btn-g{background:var(--green);color:#fff}.btn-g:hover{background:var(--board)}
 .hero{padding:clamp(48px,6vw,96px) 0 clamp(64px,8vw,112px)}
 .hgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
 .stall{display:inline-flex;gap:10px;align-items:center;background:var(--green);color:#fff;border-radius:10px;padding:8px 14px;font-weight:700;font-size:14px}
@@ -124,11 +125,11 @@ footer{padding:28px 0 36px;font-size:14px}footer .wrap{display:flex;justify-cont
 .crate img{width:100%;height:112%;object-fit:cover}
 .price{position:absolute;left:16px;top:22px;background:var(--yellow);color:var(--ink);font:400 20px/1.1 var(--slab);padding:12px 16px;border-radius:8px;transform:rotate(-5deg);box-shadow:0 10px 20px -10px rgba(0,0,0,.4)}
 /* board */
-.board{background:var(--green);color:#fff;padding:clamp(72px,9vw,120px) 0}
+.board{background:var(--board);color:var(--chalk);background-image:radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.05),transparent 60%);padding:clamp(72px,9vw,120px) 0}
 .board .eyebrow{color:var(--yellow)}
 .board h2,.extra h2,.visit h2{font:400 clamp(38px,5vw,70px)/1 var(--slab);margin-top:12px}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:44px}
-.col{border:2px solid rgba(255,255,255,.28);border-radius:16px;padding:26px}
+.col{border:2px dashed rgba(244,239,230,.35);border-radius:16px;padding:26px}
 .col h3{font:400 26px/1.1 var(--slab);color:var(--yellow)}
 .col ul{list-style:none;margin-top:14px}.col li{padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.28);font-size:18px}
 .col li:last-child{border-bottom:0}
@@ -199,6 +200,7 @@ footer{color:var(--muted)}
   </div>
 </section>
 
+<div class="calcada" aria-hidden="true"></div>
 <section class="extra" id="sandes">
   <div class="wrap">
     <div class="eyebrow reveal">Na Terra Pão</div>
