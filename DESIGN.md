@@ -32,3 +32,6 @@ Google Maps photos (2024–2026): a cream awning with red "TERRAPÃO" and "CAFÉ
 
 ## Content rules applied
 No slogan in the bio: headline is the name. Hours and phone from the bio. Sweets and pastrami from their own captions. The "Sunday 10%" promotion is left out (it may change). Owner is not named.
+
+## Instagram match (25 Dec 2026), current
+Logo look: orange #BC4A20 on white, Bebas Neue, wheat pattern (grows once), label boxes as in the feed posts, shop green.

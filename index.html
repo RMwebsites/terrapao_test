@@ -70,7 +70,7 @@
 <meta name="theme-color" content="#B3261E">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23B3261E'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='30' font-weight='700' text-anchor='middle' fill='%23fff'%3ETP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Karla:wght@400;500;700;800&display=swap" rel="stylesheet">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches||/[?&]motion\b/.test(location.search)){document.documentElement.classList.add('m');setTimeout(()=>document.documentElement.classList.remove('m'),3000)}</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}html{-webkit-text-size-adjust:100%}
@@ -147,6 +147,16 @@ footer{color:var(--muted)}
 @media (max-width:760px){.counter{grid-template-columns:1fr}.counter figure{order:-1;min-height:0;aspect-ratio:1/1}.counter .tx{padding:28px var(--g) 48px}.cols,.pair{grid-template-columns:1fr}.pair{gap:36px}.nav .brand{opacity:0;transition:opacity .3s}.nav.scrolled .brand{opacity:1}.pair figure{height:auto;aspect-ratio:4/3}.awn h1{font-size:15.6vw}.counter .btn-l{display:none}}
 
 
+/* ===== v6: match with the Instagram feed (25 Dec 2026) ===== */
+:root{--red:#BC4A20;--tag:#CC2A0C;--green:#2F6B57;--mint:#A9D8C6;--primary:#BC4A20;--today:#BC4A20;--slab:"Bebas Neue",Impact,sans-serif;--radius-btn:4px;--callbar:#1F2A26}
+h2{font-size:clamp(56px,7vw,108px);line-height:.9;letter-spacing:0}.nav{background:#fff;color:var(--red)}.menu,.status{color:var(--ink)}.brand{font-size:34px}.dot{background:#B9B2A8}.dot.open{background:#1F9D55}
+.hero{background:#fff;color:var(--ink)}.lock{text-align:center;color:var(--red);padding:clamp(4px,1vw,14px) var(--g) clamp(6px,1vw,14px)}.lock h1{font:400 clamp(90px,23.500vw,400px)/.8 var(--slab);letter-spacing:.01em;white-space:nowrap}.lock .ln{padding-top:.3em!important;margin-top:-.08em!important}
+.pc{display:flex;align-items:center;justify-content:center;gap:18px;font:400 clamp(20px,2.400vw,38px)/1 var(--slab);letter-spacing:.14em}.pc::before,.pc::after{content:"";height:3px;width:clamp(60px,17vw,280px);background:currentColor}
+.wheat{display:block;width:100%;height:clamp(92px,12.800vw,184px)}.wheat path{fill:none;stroke:var(--red);stroke-width:4.500;stroke-linejoin:round}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:4px}.duo a{position:relative;overflow:hidden;height:clamp(300px,42vw,620px);color:#fff}.duo img{width:100%;height:100%;object-fit:cover}.duo a::after{content:"";position:absolute;inset:0;background:rgba(30,15,5,.28)}.duo span{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 clamp(44px,6vw,92px)/1 var(--slab)}.duo b,.duo i{font-weight:400;font-style:normal}.duo i{background:var(--tag);padding:.12em .3em .04em;font-size:.68em}.duo i.t{font-size:1em}.duo b.s{font-size:.62em;margin-top:.16em}
+.intro{display:flex;justify-content:space-between;align-items:center;gap:24px 48px;flex-wrap:wrap;padding-top:clamp(36px,4vw,60px);padding-bottom:clamp(44px,5vw,76px)}.intro p{font-size:clamp(22px,2.200vw,30px);line-height:1.300;max-width:30ch;font-weight:500}.intro .actions{margin:0}.btn-k{border:2px solid var(--red);color:var(--red)}.btn-k:hover{background:var(--red);color:#fff}.btn-o:hover{background:#8F3412}
+.board{background:var(--green)}.board .top p{color:#fff}.cols h3{font-size:clamp(32px,3vw,44px);color:#C9F0E0}.pair h3{font-size:42px}.pair figure{border-radius:4px}.addr b{font-size:clamp(32px,3vw,44px)}.map{border-radius:4px}
+@media (max-width:760px){.lock h1{font-size:27vw}.duo a{height:62vw}.duo{grid-template-columns:1fr}.nav .brand{opacity:1}.intro .btn-k{display:none}}
 /* ===== perf (60fps): no live backdrop blur on sticky/fixed bars; only transform/opacity animate ===== */
 .nav,.callbar{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.nav{will-change:transform}
 </style>
@@ -155,19 +165,14 @@ footer{color:var(--muted)}
 <a class="skip" href="#main">Saltar para o conteúdo</a>
 
 <header class="nav" data-nav><div class="wrap">
-  <a href="#top" class="brand">Terra Pão</a>
+  <a href="#top" class="brand">Terrapão</a>
   <nav class="menu" aria-label="Secções"><a href="#banca">Na banca</a><a href="#sandes">Sandes e brunch</a><a href="#visitar">Horário</a></nav>
   <span class="status"><span class="dot" data-status-dot></span><span data-status>Mercado de Arroios</span></span>
 </div></header>
 <main id="main"><div id="top"></div>
-<section class="hero">
-  <div class="awn" data-awn><div class="cloth"><h1>Terra Pão</h1></div><div class="val" aria-hidden="true"></div></div>
-  <div class="counter">
-    <div class="tx"><p data-intro>Padaria artesanal de massa-mãe, na loja&nbsp;8 do Mercado de Arroios.</p>
-      <div class="actions" data-intro><a class="btn btn-w" href="#banca">O que há na banca</a><a class="btn btn-l" href="tel:+351910484446">Ligar 910 484 446</a></div></div>
-    <figure><img width="1500" height="1000" src="https://images.unsplash.com/photo-1547978059-2639fd612c66?auto=format&fit=crop&w=1500&h=1000&q=75" alt="Pães de massa-mãe com crosta enfarinhada" fetchpriority="high"></figure>
-  </div>
-</section>
+<section class="hero"><div class="lock"><p class="pc" data-intro><span>Padaria e café</span></p><h1 data-intro-lines aria-label="Terrapão"><span class="ln"><span>Terrapão</span></span></h1></div><div data-wheat><svg class="wheat" aria-hidden="true"><defs><pattern id="wh" width="64" height="46" patternUnits="userSpaceOnUse"><path d="M32 44V22L6 2v22zM32 44V22L58 2v22zM0 0v46M64 0v46" /></pattern></defs><rect width="100%" height="100%" fill="url(#wh)"/></svg></div>
+<div class="duo"><a href="#banca"><img width="1300" height="1000" src="https://images.unsplash.com/photo-1547978059-2639fd612c66?auto=format&fit=crop&w=1300&h=1000&q=78" alt="Pães de massa-mãe com crosta enfarinhada" fetchpriority="high"><span><b>Os pães</b><i>de todos os dias</i></span></a><a href="#banca"><img width="1300" height="1000" src="https://images.unsplash.com/photo-1783058890700-4aee307c36a9?auto=format&fit=crop&w=1300&h=1000&q=78" alt="Caracóis de canela acabados de fazer" fetchpriority="high"><span><i class="t">Pastelaria</i><b class="s">de todos os dias</b></span></a></div>
+<div class="wrap intro"><p>Padaria artesanal de massa-mãe, na loja&nbsp;8 do Mercado de Arroios.</p><div class="actions"><a class="btn btn-o" href="#banca">O que há na banca</a><a class="btn btn-k" href="tel:+351910484446">Ligar 910 484 446</a></div></div></section>
 
 <section class="board" id="banca"><div class="wrap">
   <div class="top"><h2>Na banca</h2><p>De terça a domingo</p></div>
@@ -211,9 +216,9 @@ footer{color:var(--muted)}
 
 <script>
 (() => { if (!window.MOTION) return;
-  // Signature: the awning is let down once, then the page stays still
-  gsap.fromTo('[data-awn]', { yPercent: -100 }, { yPercent: 0, duration: 1.1, ease: 'power3.out', clearProps: 'transform' });
-  gsap.fromTo('.counter img', { scale: 1.05 }, { scale: 1, duration: 1.8, ease: 'power2.out' });
+  // Signature: the wheat of the logo grows once, then the page stays still
+  gsap.fromTo('[data-wheat]', { clipPath: 'inset(100% 0 0 0)' }, { clipPath: 'inset(0% 0 0 0)', duration: 1.2, delay: .35, ease: 'power2.inOut', clearProps: 'clipPath' });
+  gsap.fromTo('.duo img', { scale: 1.05 }, { scale: 1, duration: 1.8, ease: 'power2.out' });
   // The chalk line is drawn under the board title when it comes into view
   gsap.fromTo('[data-chalk]', { strokeDasharray: 1000, strokeDashoffset: 1000 }, { strokeDashoffset: 0, duration: 1.1, ease: 'power2.inOut', scrollTrigger: { trigger: '.board', start: 'top 80%', once: true } });
 })();
